@@ -150,3 +150,6 @@ Electrical and Electronic Engineering Undergraduate
 
 Completed and tested on physical FPGA hardware.
 
+## Hardware Demonstration
+
+[Watch the FPGA Password Lock Demonstration](https://drive.google.com/file/d/1vfl-Sc6bRM0RUS--Dti_iIqsTUJDMcvt/view?usp=sharing)
